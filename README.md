@@ -14,7 +14,7 @@
 #### 1. Clone or Download the Project
 
 ```bash
-git clone https://github.com/yazuu07/RBI.git
+git clone https://github.com/chrizz00q/nayong-kanluran-react.git
 ```
 #### 2. Move the Repository to Xampp Folder
 
